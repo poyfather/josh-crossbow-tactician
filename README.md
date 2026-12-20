@@ -1,6 +1,26 @@
 # For Josh · Frost Tactician
 
+### Freeze a pack, shatter it, and see what your next upgrade actually costs.
+
+[![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-176670)](CHANGELOG.md)
+[![Platform Windows](https://img.shields.io/badge/Windows-offline-265688)](#windows-quick-install)
+[![Build Planner 6 checkpoints](https://img.shields.io/badge/Build_Planner-6_checkpoints-b57931)](#install-the-in-game-plans-on-windows)
+
+**[Download for Windows](https://github.com/poyfather/josh-crossbow-tactician/raw/refs/heads/main/Josh.exe)** · **[Download ZIP](https://github.com/poyfather/josh-crossbow-tactician/archive/refs/heads/main.zip)** · [First five minutes](docs/START-HERE.md) · [Gear examples](docs/GEAR.md) · [Get help](SUPPORT.md)
+
+Start with a level 25 Mercenary and your first two Tactician points. Follow the overlay in game, use the offline map to plan the next node, and compare a purchase against your current gear before spending currency.
+
 **Path of Exile 2 · 1.0 · Mercenary · crossbow · levels 25–100**
+
+## What you get
+
+| In the tool | Use it to |
+| --- | --- |
+| Next steps | Set level, bonus points and trial progress independently |
+| Passive route | Follow connected nodes, find the next notable and compare the next five points |
+| Uniques | Check candidate gear by level, required attributes and lost stats |
+| Compare gear | Estimate damage including reloads and flag life, resistance, budget or mana losses |
+| Install & save | Download game plans and PoB XML, save inventory notes, export and restore progress |
 
 ## Windows quick install
 
@@ -35,6 +55,11 @@ Trial and quest points depend on progress. Use the next file for extra points. C
 
 ## Play the build
 
+| Load | Fire | Change ammo when |
+| --- | --- | --- |
+| Permafrost Bolts | Freeze a pack or priority target | The enemy is frozen |
+| Fragmentation Rounds | Shatter the frozen target | The freeze has been consumed |
+
 Use one crossbow. Bind **Fire Crossbow** independently from both ammunition loads. Load Permafrost Bolts with Cold Attunement and Elemental Armament I, fire until frozen, then load Fragmentation Rounds with Rapid Attacks I and Double Barrel I and fire at the frozen target. Swap back for the next pack. On bosses keep firing Permafrost if freeze is slow. Try Freezing Mark when available. Herald of Ice is optional if Spirit permits. Upgrade supports as they become available, keeping the mana cost sustainable.
 
 ## Gear checks
@@ -47,6 +72,37 @@ Use one crossbow. Bind **Fire Crossbow** independently from both ammunition load
 ## Path of Building Community for PoE 2
 
 Optional. Save [Josh-Tactician.xml](Josh-Tactician.xml) in your PoB 2 Builds folder. Open it from the build list and use the tree selector. The six trees share a level 25 example character with a plain Varnished Crossbow. Change level, gem levels, equipment, trial progress and enemy settings yourself. Compare single targets and conditional frozen hits separately. The XML is for PoB only.
+
+## Project layout
+
+```text
+├── Josh.exe               Windows launcher and plan installer
+├── Josh.html              Standalone app and embedded downloads
+├── Josh-*.build           Six PoE 2 Build Planner checkpoints
+├── Josh-Tactician.xml     Path of Building Community model
+├── Launcher.cs            Windows launcher source
+├── build.cmd              Compile and verify embedded resources
+├── verify.mjs             Test routes, downloads and gear calculations
+└── docs/
+    ├── START-HERE.md      First session and controller setup
+    └── GEAR.md            Worked comparison and shopping checklist
+```
+
+## Development
+
+Run `node verify.mjs` with Node 20+ from the extracted folder. The tests exercise all 76 levels, six checkpoint counts, connectivity, embedded downloads and the gear example. On Windows, run `build.cmd` to rebuild Josh.exe and test extraction twice in a fresh temporary folder. Neither test needs a game login.
+
+## Documentation map
+
+| Looking for | Read |
+| --- | --- |
+| First session or boss rotation | [Player walkthrough](docs/START-HERE.md) |
+| Why an upgrade might lose mana | [Worked gear comparison](docs/GEAR.md) |
+| Design and data flow | [Architecture](ARCHITECTURE.md) · [Build decisions](DECISIONS.md) |
+| Changes and plans | [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) |
+| Reports and maintenance | [Support](SUPPORT.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) |
+
+## Sources and limits
 
 Generated with PoB's 1.0 tree and game exporter. The in-game files retain both ammunition groups with starter supports and omit the default attack and placeholder equipment. Checked the exported passives against the proposed paths. No access to your character or live trade prices. Unofficial fan tool.
 

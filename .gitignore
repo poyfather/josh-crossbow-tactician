@@ -1,0 +1,7 @@
+*.pdb
+*.user
+Josh-progress*.json
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
