@@ -2,6 +2,18 @@
 
 **Path of Exile 2 · 1.0 · Mercenary · crossbow · levels 25–100**
 
+## Windows quick install
+
+**[Download Josh.exe](https://github.com/poyfather/josh-crossbow-tactician/raw/refs/heads/main/Josh.exe)** and run it on Windows 10/11 with .NET Framework 4.x. No administrator access or game login needed. This is an unsigned community tool. If Windows blocks it or you prefer a browser, use the ZIP instructions below and open Josh.html directly.
+
+1. Choose **Yes** to add the six missing plans and open the optimizer. Choose **No** for the optimizer alone. Existing .build files are never replaced. On repeat launches you can choose No.
+2. In game press **P → Build Planner → Josh | Frost Tactician 25**. The plan is an overlay. Allocate points manually, then switch plans as you progress.
+3. In the optimizer enter your level, bonus regular points and earned trials. Use **Compare gear** with your own numbers. Progress is saved in this browser if supported. Export JSON under **Install & save** before changing browsers.
+
+The app opens its embedded page at `%LOCALAPPDATA%\JoshFrostTactician\Josh.html` in your default browser. No game automation or telemetry. To uninstall, remove this folder, the downloaded executable and only the Josh plans you added. Clear local page data in the browser if needed.
+
+SHA-256 for the published executable is `4250B41C8E7D81A511B8EA5AD6A35173EE6F6E0C1427CB5DC7EC0E722967A14E`. Check with `Get-FileHash .\Josh.exe` in PowerShell. To rebuild from source run build.cmd in the extracted project with the 64-bit .NET Framework compiler. The self-check uses a temporary folder and verifies all embedded files byte for byte, including repeat installation.
+
 ## Install the in-game plans on Windows
 
 1. Choose **Code → Download ZIP** on GitHub, then **Extract All**. Open the extracted folder. To get only the [level 25 plan](https://raw.githubusercontent.com/poyfather/josh-crossbow-tactician/main/Josh-25.build), right-click the link and save as Josh-25.build. Check that Windows didn't add .txt.
