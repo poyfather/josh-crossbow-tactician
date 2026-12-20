@@ -1,0 +1,206 @@
+{
+  "ascendancy": "Mercenary1",
+  "description": "40 | 39 regular + 4 trial. Earn trial points separately. Freeze with Permafrost Bolts, switch to Fragmentation Rounds and fire to shatter. Mark, grenade and Herald are optional. Prioritize a strong physical crossbow with added cold. Check requirements before swaps.",
+  "inventory_slots": [],
+  "name": "Josh | Frost Tactician 40",
+  "passives": [
+    {
+      "id": "strength81",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow15_",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles28_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Start",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow14",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes46",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow16",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow11",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_mercenary_notable2",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength33_",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Notable5",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles21_",
+      "weapon_set": 0
+    },
+    {
+      "id": "dexterity79",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist597",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow18",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow27",
+      "weapon_set": 0
+    },
+    {
+      "id": "dexterity73",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Small5_",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow12",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed14",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength35",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength34",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles7",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow13",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength37",
+      "weapon_set": 0
+    },
+    {
+      "id": "attack_speed2_",
+      "weapon_set": 0
+    },
+    {
+      "id": "armour_and_evasion2",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Notable4_",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_regeneration17_",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength32",
+      "weapon_set": 0
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "weapon_set": 0
+    },
+    {
+      "id": "dexterity77",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes30_",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles6__",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow29",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow2",
+      "weapon_set": 0
+    },
+    {
+      "id": "attributes42",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow3",
+      "weapon_set": 0
+    },
+    {
+      "id": "projectiles18",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength36",
+      "weapon_set": 0
+    },
+    {
+      "id": "AscendancyMercenary1Small4",
+      "weapon_set": 0
+    },
+    {
+      "id": "dexterity13",
+      "weapon_set": 0
+    },
+    {
+      "id": "strength82",
+      "weapon_set": 0
+    },
+    {
+      "id": "crossbow1",
+      "weapon_set": 0
+    },
+    {
+      "id": "life_regeneration24",
+      "weapon_set": 0
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Load first and fire until frozen. Upgrade with your attributes and mana.",
+      "id": "Metadata/Items/Gem/SkillGemPermafrostBolts",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemColdInfusion",
+        "Metadata/Items/Gems/SupportGemPrimalArmament"
+      ]
+    },
+    {
+      "additional_text": "Load next and fire at a frozen target. Reload Permafrost for the next pack.",
+      "id": "Metadata/Items/Gem/SkillGemFragmentationRounds",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMartialTempo",
+        "Metadata/Items/Gem/SupportGemDoubleBarrel"
+      ]
+    }
+  ]
+}
